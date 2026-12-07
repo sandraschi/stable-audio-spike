@@ -4,3 +4,7 @@ out/
 *.wav
 *.log
 __pycache__/
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
